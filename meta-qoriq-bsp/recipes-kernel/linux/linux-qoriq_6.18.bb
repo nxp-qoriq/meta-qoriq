@@ -4,7 +4,6 @@ LINUX_VERSION = "6.18.37"
 LINUX_QORIQ_BRANCH ?= "lf-6.18.y"
 LINUX_QORIQ_SRC ?= "git://github.com/nxp-qoriq/linux.git;protocol=https"
 SRC_URI = "${LINUX_QORIQ_SRC};branch=${LINUX_QORIQ_BRANCH}"
-SRC_URI:append:qoriq-arm = " file://0001-arm-tools-gen-mach-types-use-basename-to-avoid-embed.patch"
 SRCREV = "6e694eda40aabd6671fca82b5416dbd76beeebb9"
 
 require linux-qoriq.inc

@@ -20,6 +20,8 @@ IMAGE_INSTALL:append = " \
     ${@bb.utils.contains('LINUX_QORIQ_BRANCH', 'next-base', '', 'fmc', d)} \
     sudo \ 
     curl \
+    zstd \
+    flex-installer \
 "
 IMAGE_INSTALL:remove:ls1021atwr = "restool"
 

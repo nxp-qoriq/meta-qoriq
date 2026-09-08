@@ -11,12 +11,12 @@ do_compile[noexec] = "1"
 
 do_install() {
     install -d ${D}${bindir}
-    install -m 0644 ${UNPACKDIR}/flex-installer ${D}${bindir}
+    install -m 0755 ${UNPACKDIR}/flex-installer ${D}${bindir}
 }
 
 do_deploy() {
     install -d ${DEPLOY_DIR_IMAGE}
-    install -m 644 ${UNPACKDIR}/flex-installer ${DEPLOY_DIR_IMAGE}/flex-installer
+    install -m 0755 ${UNPACKDIR}/flex-installer ${DEPLOY_DIR_IMAGE}/flex-installer
 }
 addtask deploy after do_install before do_build
 

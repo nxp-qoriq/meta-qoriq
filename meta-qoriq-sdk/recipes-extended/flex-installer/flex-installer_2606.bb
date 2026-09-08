@@ -2,6 +2,8 @@ SUMMARY = "A flexible distro installer bash script"
 LICENSE = "BSD-3-Clause"
 LIC_FILES_CHKSUM = "file://flex-installer;beginline=1;endline=9;md5=f71cfcd2ef6de910dc405a7423dc07d9"
 
+S = "${UNPACKDIR}"
+
 SRC_URI = "file://flex-installer"
 
 inherit deploy

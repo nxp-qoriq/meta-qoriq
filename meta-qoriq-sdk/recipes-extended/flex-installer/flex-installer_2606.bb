@@ -8,7 +8,11 @@ inherit deploy
 
 do_configure[noexc] = "1"
 do_compile[noexec] = "1"
-do_install[noexec] = "1"
+
+do_install() {
+    install -d ${D}${bindir}
+    install -m 0644 ${UNPACKDIR}/flex-installer ${D}${bindir}
+}
 
 do_deploy() {
     install -d ${DEPLOY_DIR_IMAGE}

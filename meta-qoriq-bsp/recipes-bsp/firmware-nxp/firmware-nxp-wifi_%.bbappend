@@ -31,6 +31,7 @@ PACKAGES:remove = " \
 "
 RDEPENDS:${PN}-all-sdio:remove = " \
     ${PN}-nxp8997-sdio \
+    ${PN}-nxpiw416-sdio \
 "
 
 COMPATIBLE_MACHINE = "(qoriq)"

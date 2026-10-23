@@ -17,6 +17,7 @@ TOOLCHAIN_HOST_TASK += " \
     nativesdk-gnutls-dev \
     nativesdk-binutils \
     nativesdk-gcc nativesdk-gcc-symlinks \
+    nativesdk-gcc-runtime \
 "
 
 TOOLCHAIN_HOST_TASK:append:e500v2 = " \

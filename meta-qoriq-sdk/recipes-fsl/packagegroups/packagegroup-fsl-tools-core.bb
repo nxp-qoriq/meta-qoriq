@@ -87,6 +87,8 @@ PKGS ?= " \
     optee-os-qoriq \
     optee-client-qoriq \
     optee-test-qoriq \
+    opensc \
+    pkcs11-provider \
     restool \
     spc \
     tsntool \

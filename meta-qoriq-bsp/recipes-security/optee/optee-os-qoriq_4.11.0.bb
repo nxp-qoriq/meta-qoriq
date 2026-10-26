@@ -2,7 +2,7 @@
 
 require recipes-security/optee-qoriq/optee-os.nxp.inc
 
-OPTEE_OS_BRANCH = "lf_4.11.y"
+OPTEE_OS_BRANCH = "lf-6.18.54_2.2.0"
 SRCREV = "${AUTOREV}"
 PV:append = "+git"
 

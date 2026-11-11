@@ -22,7 +22,7 @@ SRC_URI = "${UBOOT_SRC};branch=${UBOOT_BRANCH}"
 SRC_URI:append:qoriq-ppc = "\
     file://0001-add-typedef-to-avoid-multiple-definition-issue.patch \
 "
-SRCREV = "905745e89646e8a7c8eea7b8aec233c145509805"
+SRCREV = "97fc91b864bf4df352a6c62ffa74eb42949265be"
 
 B = "${UNPACKDIR}/build"
 PV:append = "+fslgit"

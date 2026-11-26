@@ -7,7 +7,7 @@ HOMEPAGE = "https://www.op-tee.org/"
 require recipes-security/optee-qoriq/optee-os.nxp.inc
 DEPENDS += "python3-pycryptodome-native"
 
-OPTEE_OS_BRANCH = "lf_4.11.y"
+OPTEE_OS_BRANCH = "lf-6.18.54_2.2.0"
 SRCREV = "7fdd331b8c956d198d4c9140436ff29d38e65f1f"
 PV:append = "+git"
 

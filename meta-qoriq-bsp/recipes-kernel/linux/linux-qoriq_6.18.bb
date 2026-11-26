@@ -4,7 +4,7 @@ LINUX_VERSION = "6.18.54"
 LINUX_QORIQ_BRANCH ?= "lf-6.18.y"
 LINUX_QORIQ_SRC ?= "git://github.com/nxp-qoriq/linux.git;protocol=https"
 SRC_URI = "${LINUX_QORIQ_SRC};branch=${LINUX_QORIQ_BRANCH}"
-SRCREV = "9c44732f5d4b0b506931b57a4db8881d2c6970b7"
+SRCREV = "95410b04686fe850013838671606751bf66370a4"
 
 require linux-qoriq.inc
 #  do_kernel_version_sanity_check will check kernel version with PV,

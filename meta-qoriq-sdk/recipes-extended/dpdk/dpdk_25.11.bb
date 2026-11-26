@@ -10,7 +10,7 @@ DEPENDS = "python3-pyelftools-native"
 DPDK_SRC ?= "git://github.com/nxp-qoriq/dpdk;protocol=https"
 SRC_URI = "${DPDK_SRC};branch=${SRCBRANCH}"
 SRCBRANCH = "25.11-lf-rel"
-SRCREV = "cdc714a50149042ae374f23a7039ab94e6894944"
+SRCREV = "e10ab71199b8095d5e7385d1975054bcf89812b0"
 
 inherit meson pkgconfig
 

@@ -3,7 +3,7 @@
 require recipes-security/optee-qoriq/optee-os.nxp.inc
 
 OPTEE_OS_BRANCH = "lf-6.18.54_2.2.0"
-SRCREV = "${AUTOREV}"
+SRCREV = "7fdd331b8c956d198d4c9140436ff29d38e65f1f"
 PV:append = "+git"
 
 SRC_URI:remove = " file://0007-allow-setting-sysroot-for-clang.patch"
